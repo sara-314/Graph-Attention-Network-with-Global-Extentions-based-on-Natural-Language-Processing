@@ -1,0 +1,13 @@
+Model,Accuracy,std,F1 score,std
+baseline,tensor(0.5705),tensor(0.0196),tensor(0.6237),tensor(0.0343)
+global,tensor(0.5459),tensor(0.0286),tensor(0.6002),tensor(0.0574)
+sparse,tensor(0.5578),tensor(0.0223),tensor(0.6090),tensor(0.0474)
+two_ring,tensor(0.5403),tensor(0.0292),tensor(0.5833),tensor(0.0567)
+diluted,tensor(0.5456),tensor(0.0096),tensor(0.6034),tensor(0.0162)
+diluted_aw,tensor(0.5449),tensor(0.0250),tensor(0.5975),tensor(0.0271)
+degree,tensor(0.5682),tensor(0.0237),tensor(0.6154),tensor(0.0381)
+twoLayer,tensor(0.5581),tensor(0.0192),tensor(0.5976),tensor(0.0241)
+threeLayer,tensor(0.5753),tensor(0.0154),tensor(0.6247),tensor(0.0306)
+fourLayer,tensor(0.5733),tensor(0.0198),tensor(0.6316),tensor(0.0306)
+twoLayer_global,tensor(0.5406),tensor(0.0243),tensor(0.5824),tensor(0.0353)
+singleLayer_global_node,tensor(0.5486),tensor(0.0131),tensor(0.6044),tensor(0.0148)
